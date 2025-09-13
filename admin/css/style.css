@@ -1,0 +1,45 @@
+/* admin/css/style.css */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fb;
+  margin: 0;
+  padding: 0;
+}
+.login-box {
+  width: 320px;
+  margin: 60px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+.admin-nav {
+  background: #fff;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+.admin-nav a {
+  margin-right: 10px;
+  color: #333;
+}
+.cards {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0;
+}
+.cards div {
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+table {
+  background: #fff;
+  border-collapse: collapse;
+  width: 100%;
+}
+table td,
+table th {
+  padding: 8px;
+  border: 1px solid #eee;
+}
